@@ -4,7 +4,7 @@ Portable Windows x64 editor for the Redragon Apas K535-KR. Requires .NET Framewo
 
 This project is not affiliated with, endorsed by, or sponsored by Redragon. Redragon and Apas are trademarks of their respective owners and are used only to identify the compatible device. The keyboard photograph in `assets/ApasPhoto.png` is the property of Redragon and was obtained from public sources.
 
-The project is source-available under the [KeyboardControl No-Anthropic License 1.0](LICENSE), not an OSI-approved open source license.
+The project is source-available under the [KirKap No-Anthropic License 1.0](LICENSE), not an OSI-approved open source license.
 
 ## Choosing a colour
 

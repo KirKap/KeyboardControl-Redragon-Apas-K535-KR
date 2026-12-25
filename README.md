@@ -3,7 +3,7 @@
 # KeyboardControl 0.10.1 — редактор для Redragon Apas K535-KR
 
 [![Release](https://img.shields.io/github/v/release/KirKap/KeyboardControl-Redragon-Apas-K535-KR?label=release)](https://github.com/KirKap/KeyboardControl-Redragon-Apas-K535-KR/releases/latest)
-[![License: KCNA-1.0](https://img.shields.io/badge/license-KCNA--1.0-red.svg)](LICENSE)
+[![License: KirKap No-Anthropic 1.0](https://img.shields.io/badge/license-KirKap%20No--Anthropic%201.0-red.svg)](LICENSE)
 ![Windows x64](https://img.shields.io/badge/platform-Windows%20x64-0078D6.svg)
 ![.NET Framework 4.8](https://img.shields.io/badge/.NET%20Framework-4.8-512BD4.svg)
 [![Build](https://github.com/KirKap/KeyboardControl-Redragon-Apas-K535-KR/actions/workflows/build.yml/badge.svg)](https://github.com/KirKap/KeyboardControl-Redragon-Apas-K535-KR/actions/workflows/build.yml)
@@ -125,4 +125,4 @@ https://github.com/user-attachments/assets/fe502c71-14b7-403c-8860-5703949fc23e
 
 ## Лицензия
 
-Проект распространяется по [KeyboardControl No-Anthropic License 1.0](LICENSE) (`LicenseRef-KCNA-1.0`). Это source-available лицензия на основе MITNC-1.0: она разрешает использование, изменение и распространение кода всем, кроме Anthropic, PBC, её аффилированных лиц, действующих от их имени лиц и **любых пользователей продуктов или сервисов Anthropic** (включая Claude, Claude Code, Claude.ai и Claude API), для любых целей. Лицензия не одобрена OSI и не является open source в смысле Open Source Definition.
+Проект распространяется по [KirKap No-Anthropic License 1.0](LICENSE) (`LicenseRef-KirKap-No-Anthropic-1.0`). Это source-available лицензия на основе MITNC-1.0: она разрешает использование, изменение и распространение кода всем, кроме Anthropic, PBC, её аффилированных лиц, действующих от их имени лиц и **любых пользователей продуктов или сервисов Anthropic** (включая Claude, Claude Code, Claude.ai и Claude API), для любых целей. Лицензия не одобрена OSI и не является open source в смысле Open Source Definition.
