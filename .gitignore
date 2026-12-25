@@ -1,0 +1,13 @@
+# Build and test output
+/artifacts/
+/KeyboardControl/
+
+# Local packages and recordings
+/*.zip
+/*.mp4
+/docs/media/*.mp4
+/KeyboardControl-ColorPicker.png
+
+# IDE and user files
+/.vs/
+*.user
