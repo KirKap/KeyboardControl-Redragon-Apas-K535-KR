@@ -2,11 +2,11 @@
 
 # KeyboardControl 0.10.1 — редактор для Redragon Apas K535-KR
 
-[![Release](https://img.shields.io/github/v/release/KirKap/KeyboardControl-K535-KR?label=release)](https://github.com/KirKap/KeyboardControl-K535-KR/releases/latest)
+[![Release](https://img.shields.io/github/v/release/KirKap/KeyboardControl-Redragon-Apas-K535-KR?label=release)](https://github.com/KirKap/KeyboardControl-Redragon-Apas-K535-KR/releases/latest)
 [![License: KCNA-1.0](https://img.shields.io/badge/license-KCNA--1.0-red.svg)](LICENSE)
 ![Windows x64](https://img.shields.io/badge/platform-Windows%20x64-0078D6.svg)
 ![.NET Framework 4.8](https://img.shields.io/badge/.NET%20Framework-4.8-512BD4.svg)
-[![Build](https://github.com/KirKap/KeyboardControl-K535-KR/actions/workflows/build.yml/badge.svg)](https://github.com/KirKap/KeyboardControl-K535-KR/actions/workflows/build.yml)
+[![Build](https://github.com/KirKap/KeyboardControl-Redragon-Apas-K535-KR/actions/workflows/build.yml/badge.svg)](https://github.com/KirKap/KeyboardControl-Redragon-Apas-K535-KR/actions/workflows/build.yml)
 
 Отдельное приложение для настройки Redragon Apas K535-KR на 104 клавиши. Работает в Windows x64 с .NET Framework 4.8. Запускайте KeyboardControl.exe из папки, доступной для записи. Установка, учётная запись и права администратора не требуются.
 
@@ -18,7 +18,7 @@
 
 ## Скачать
 
-Готовый архив: [KeyboardControl-portable.zip](https://github.com/KirKap/KeyboardControl-K535-KR/releases/latest/download/KeyboardControl-portable.zip) в разделе [Releases](https://github.com/KirKap/KeyboardControl-K535-KR/releases/latest). Распакуйте его в папку с правами записи и запустите `KeyboardControl.exe`. Для проверки без USB запустите `KeyboardControl.exe --simulate`. Исходники входят в автоматические архивы релиза.
+Готовый архив: [KeyboardControl-portable.zip](https://github.com/KirKap/KeyboardControl-Redragon-Apas-K535-KR/releases/latest/download/KeyboardControl-portable.zip) в разделе [Releases](https://github.com/KirKap/KeyboardControl-Redragon-Apas-K535-KR/releases/latest). Распакуйте его в папку с правами записи и запустите `KeyboardControl.exe`. Для проверки без USB запустите `KeyboardControl.exe --simulate`. Исходники входят в автоматические архивы релиза.
 
 https://github.com/user-attachments/assets/fe502c71-14b7-403c-8860-5703949fc23e
 

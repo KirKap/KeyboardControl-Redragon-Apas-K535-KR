@@ -2,11 +2,11 @@
 
 # KeyboardControl 0.10.1 — editor for Redragon Apas K535-KR
 
-[![Release](https://img.shields.io/github/v/release/KirKap/KeyboardControl-K535-KR?label=release)](https://github.com/KirKap/KeyboardControl-K535-KR/releases/latest)
+[![Release](https://img.shields.io/github/v/release/KirKap/KeyboardControl-Redragon-Apas-K535-KR?label=release)](https://github.com/KirKap/KeyboardControl-Redragon-Apas-K535-KR/releases/latest)
 [![License: KCNA-1.0](https://img.shields.io/badge/license-KCNA--1.0-red.svg)](LICENSE)
 ![Windows x64](https://img.shields.io/badge/platform-Windows%20x64-0078D6.svg)
 ![.NET Framework 4.8](https://img.shields.io/badge/.NET%20Framework-4.8-512BD4.svg)
-[![Build](https://github.com/KirKap/KeyboardControl-K535-KR/actions/workflows/build.yml/badge.svg)](https://github.com/KirKap/KeyboardControl-K535-KR/actions/workflows/build.yml)
+[![Build](https://github.com/KirKap/KeyboardControl-Redragon-Apas-K535-KR/actions/workflows/build.yml/badge.svg)](https://github.com/KirKap/KeyboardControl-Redragon-Apas-K535-KR/actions/workflows/build.yml)
 
 A standalone application for configuring the Redragon Apas K535-KR with 104 keys. Runs on Windows x64 with .NET Framework 4.8. Start KeyboardControl.exe from a writable folder. No installation, account, or administrator rights are required.
 
@@ -18,7 +18,7 @@ A standalone application for configuring the Redragon Apas K535-KR with 104 keys
 
 ## Download
 
-Ready-to-use archive: [KeyboardControl-portable.zip](https://github.com/KirKap/KeyboardControl-K535-KR/releases/latest/download/KeyboardControl-portable.zip) in [Releases](https://github.com/KirKap/KeyboardControl-K535-KR/releases/latest). Extract it to a writable folder and run `KeyboardControl.exe`. To test without USB, run `KeyboardControl.exe --simulate`. Source code is included in the automatic release archives.
+Ready-to-use archive: [KeyboardControl-portable.zip](https://github.com/KirKap/KeyboardControl-Redragon-Apas-K535-KR/releases/latest/download/KeyboardControl-portable.zip) in [Releases](https://github.com/KirKap/KeyboardControl-Redragon-Apas-K535-KR/releases/latest). Extract it to a writable folder and run `KeyboardControl.exe`. To test without USB, run `KeyboardControl.exe --simulate`. Source code is included in the automatic release archives.
 
 https://github.com/user-attachments/assets/fe502c71-14b7-403c-8860-5703949fc23e
 
