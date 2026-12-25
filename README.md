@@ -1,3 +1,5 @@
+[![Русский](https://img.shields.io/badge/RU-%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-2da44e?style=for-the-badge)](README.md) [![English](https://img.shields.io/badge/ENG-English-6e7781?style=for-the-badge)](README.en.md)
+
 # KeyboardControl 0.10.1 — редактор для Redragon Apas K535-KR
 
 [![Release](https://img.shields.io/github/v/release/KirKap/KeyboardControl-K535-KR?label=release)](https://github.com/KirKap/KeyboardControl-K535-KR/releases/latest)
@@ -8,6 +10,8 @@
 
 Отдельное приложение для настройки Redragon Apas K535-KR на 104 клавиши. Работает в Windows x64 с .NET Framework 4.8. Запускайте KeyboardControl.exe из папки, доступной для записи. Установка, учётная запись и права администратора не требуются.
 
+**Программа проверена создателем и работает на данной клавиатуре полностью.**
+
 > **Проект не связан с Redragon, не одобрен ею и не спонсируется.** Redragon и Apas — товарные знаки соответствующих правообладателей. Названия используются только для обозначения совместимого устройства. Фотография клавиатуры в `assets/ApasPhoto.png` является собственностью Redragon и получена из открытых источников; она используется для визуализации устройства.
 
 **Привязанная Apas 320F:5000:0103 подключается автоматически.** При запуске, повторном подключении и выборе профиля программа применяет весь локальный профиль и активирует его слот. Правки сохраняются на клавиатуре без отдельной кнопки.
@@ -16,26 +20,9 @@
 
 Готовый архив: [KeyboardControl-portable.zip](https://github.com/KirKap/KeyboardControl-K535-KR/releases/latest/download/KeyboardControl-portable.zip) в разделе [Releases](https://github.com/KirKap/KeyboardControl-K535-KR/releases/latest). Распакуйте его в папку с правами записи и запустите `KeyboardControl.exe`. Для проверки без USB запустите `KeyboardControl.exe --simulate`. Исходники входят в автоматические архивы релиза.
 
-## Видео
+https://github.com/user-attachments/assets/fe502c71-14b7-403c-8860-5703949fc23e
 
-Ролики записаны на версиях 0.9.x и показывают работу редактора, нажатий и подсветки в реальном времени. Актуальный внешний вид — на скриншотах ниже.
-
-<table>
-<tr>
-<td width="33%" valign="top">
-<video controls preload="metadata" poster="https://raw.githubusercontent.com/KirKap/KeyboardControl-K535-KR/main/docs/media/ui-overview.png" src="https://github.com/user-attachments/assets/2aa1a03c-110d-49b8-9712-b1a287fcbbe9"></video>
-<b>Демонстрация</b><br>2:17, 60 fps
-</td>
-<td width="33%" valign="top">
-<video controls preload="metadata" poster="https://raw.githubusercontent.com/KirKap/KeyboardControl-K535-KR/main/docs/media/keyboard.png" src="https://github.com/user-attachments/assets/f08e13a8-7cea-469a-ac8a-4c728d4acc3b"></video>
-<b>Нажатия и подсветка 0.9.2</b><br>0:55, 60 fps
-</td>
-<td width="33%" valign="top">
-<video controls preload="metadata" poster="https://raw.githubusercontent.com/KirKap/KeyboardControl-K535-KR/main/docs/media/ui-overview.png" src="https://github.com/user-attachments/assets/f11735b7-6a23-45c4-a3f9-7f6426a4de1c"></video>
-<b>Нажатия и подсветка 0.9.3</b><br>1:14, 60 fps
-</td>
-</tr>
-</table>
+*презентация интерфейса*
 
 ## Скриншоты
 

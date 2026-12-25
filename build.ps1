@@ -30,10 +30,10 @@ if($Movie) {
  if($LASTEXITCODE){throw 'Capture'}
 }
 if($Package) {
- Copy-Item README.md,Help.md,COMPATIBILITY.md,LICENSE KeyboardControl -Force
+ Copy-Item README.md,README.en.md,Help.md,COMPATIBILITY.md,LICENSE KeyboardControl -Force
  New-Item -ItemType Directory -Force -Path 'KeyboardControl\Examples' | Out-Null
  Copy-Item 'Examples\Ripple.json','Examples\Night.conf' 'KeyboardControl\Examples' -Force
- Compress-Archive -LiteralPath @('KeyboardControl\KeyboardControl.exe','KeyboardControl\README.md','KeyboardControl\Help.md','KeyboardControl\COMPATIBILITY.md','KeyboardControl\LICENSE','Examples') -DestinationPath KeyboardControl-portable.zip -Force
- Compress-Archive -LiteralPath @('native','tests','assets','Examples','build.ps1','.clang-format','LICENSE','README.md','Help.md','COMPATIBILITY.md') -DestinationPath KeyboardControl-source.zip -Force
+ Compress-Archive -LiteralPath @('KeyboardControl\KeyboardControl.exe','KeyboardControl\README.md','KeyboardControl\README.en.md','KeyboardControl\Help.md','KeyboardControl\COMPATIBILITY.md','KeyboardControl\LICENSE','Examples') -DestinationPath KeyboardControl-portable.zip -Force
+ Compress-Archive -LiteralPath @('native','tests','assets','Examples','build.ps1','.clang-format','LICENSE','README.md','README.en.md','Help.md','COMPATIBILITY.md') -DestinationPath KeyboardControl-source.zip -Force
 }
 Get-Item KeyboardControl\KeyboardControl.exe | Select-Object FullName,Length
